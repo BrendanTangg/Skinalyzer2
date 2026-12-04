@@ -6,3 +6,5 @@ best.pt:Zone.Identifier
 runs/
 train/labels.cache
 val/labels.cache
+datasets/
+__pycache__/
